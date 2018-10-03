@@ -1,0 +1,1 @@
+This is a place for you guys to contribute your ideas into what you want the bot to do or better ways for it to run!
